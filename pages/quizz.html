@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Informatique Générale — Tony Charmant</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header class="site-header"><div class="container header-inner">
+    <a class="brand" href="../index.html"><img class="brand-mark" src="../assets/img/tonyChar_PROFIL.jpg" alt="Tony Charmant"> Tony Charmant</a>
+    <button class="nav-toggle" aria-label="Ouvrir le menu">☰</button>
+    <nav class="main-nav" aria-label="Navigation principale"><a href="../index.html">Accueil</a><a href="parcours.html">Parcours</a><a href="competences.html">Compétences</a><a href="stages.html">Stages</a><a href="manifestations.html">Événements</a><a href="matieres.html">Projets</a><a href="passions.html">Passions</a><a href="quizz.html" class="active">Quiz</a><a href="contact.html">Contact</a><a href="temoignage.html">Témoignage</a></nav>
+  </div></header>
+
+  <main>
+    <section class="block"><div class="container" style="max-width:820px">
+      <h2 class="section-title">Quiz : Culture Générale Informatique</h2>
+      <p style="color:var(--muted);text-align:center;margin-bottom:2rem">12 questions couvrant la programmation, l'architecture, les OS et les réseaux. Valide pour obtenir ta note !</p>
+
+      <form id="quiz-form" novalidate>
+        <fieldset><legend>1. Qu'est-ce qu'une variable en programmation ?</legend><label><input type="radio" name="q1" value="0"> Un lien hypertexte</label><label><input type="radio" name="q1" value="1"> Un espace mémoire nommé pour stocker une donnée</label><label><input type="radio" name="q1" value="2"> Une fonction mathématique complexe</label><label><input type="radio" name="q1" value="3"> Un type de fichier exécutable</label></fieldset>
+        <fieldset><legend>2. En langage C, quel caractère est utilisé pour terminer une instruction ?</legend><label><input type="radio" name="q2" value="0"> La virgule (,)</label><label><input type="radio" name="q2" value="1"> Le deux-points (:)</label><label><input type="radio" name="q2" value="2"> Le point-virgule (;)</label><label><input type="radio" name="q2" value="3"> Le point (.)</label></fieldset>
+        <fieldset><legend>3. Quel composant est considéré comme le "cerveau" de l'ordinateur ?</legend><label><input type="radio" name="q3" value="0"> Le processeur (CPU)</label><label><input type="radio" name="q3" value="1"> La carte graphique (GPU)</label><label><input type="radio" name="q3" value="2"> Le disque dur (HDD/SSD)</label><label><input type="radio" name="q3" value="3"> La mémoire vive (RAM)</label></fieldset>
+        <fieldset><legend>4. Quel est le rôle principal d'un système d'exploitation ?</legend><label><input type="radio" name="q4" value="0"> Compiler le code source en binaire</label><label><input type="radio" name="q4" value="1"> Gérer les ressources matérielles et logicielles de l'ordinateur</label><label><input type="radio" name="q4" value="2"> Naviguer sur Internet et envoyer des emails</label><label><input type="radio" name="q4" value="3"> Créer et administrer des bases de données</label></fieldset>
+        <fieldset><legend>5. Que signifie l'acronyme SQL ?</legend><label><input type="radio" name="q5" value="0"> Simple Question Language</label><label><input type="radio" name="q5" value="1"> Structured Query List</label><label><input type="radio" name="q5" value="2"> Structured Query Language</label><label><input type="radio" name="q5" value="3"> System Quality Level</label></fieldset>
+        <fieldset><legend>6. Quelle adresse IP est utilisée pour la boucle locale (localhost) ?</legend><label><input type="radio" name="q6" value="0"> 192.168.1.1</label><label><input type="radio" name="q6" value="1"> 127.0.0.1</label><label><input type="radio" name="q6" value="2"> 255.255.255.0</label><label><input type="radio" name="q6" value="3"> 8.8.8.8</label></fieldset>
+        <fieldset><legend>7. Quelle structure de données fonctionne selon le principe LIFO (Last In, First Out) ?</legend><label><input type="radio" name="q7" value="0"> Une pile (Stack)</label><label><input type="radio" name="q7" value="1"> Une file (Queue)</label><label><input type="radio" name="q7" value="2"> Un tableau (Array)</label><label><input type="radio" name="q7" value="3"> Un arbre binaire (Tree)</label></fieldset>
+        <fieldset><legend>8. Quel code de statut HTTP indique qu'une requête a réussi ?</legend><label><input type="radio" name="q8" value="0"> 404 Not Found</label><label><input type="radio" name="q8" value="1"> 200 OK</label><label><input type="radio" name="q8" value="2"> 500 Internal Server Error</label><label><input type="radio" name="q8" value="3"> 301 Moved Permanently</label></fieldset>
+        <fieldset><legend>9. Combien de bits y a-t-il dans un octet (byte) ?</legend><label><input type="radio" name="q9" value="0"> 4 bits</label><label><input type="radio" name="q9" value="1"> 16 bits</label><label><input type="radio" name="q9" value="2"> 8 bits</label><label><input type="radio" name="q9" value="3"> 32 bits</label></fieldset>
+        <fieldset><legend>10. Quelle est la complexité temporelle d'une recherche binaire sur un tableau trié ?</legend><label><input type="radio" name="q10" value="0"> O(n)</label><label><input type="radio" name="q10" value="1"> O(n²)</label><label><input type="radio" name="q10" value="2"> O(log n)</label><label><input type="radio" name="q10" value="3"> O(1)</label></fieldset>
+        <fieldset><legend>11. Quelle commande Git enregistre les modifications dans le dépôt local ?</legend><label><input type="radio" name="q11" value="0"> git push</label><label><input type="radio" name="q11" value="1"> git pull</label><label><input type="radio" name="q11" value="2"> git commit</label><label><input type="radio" name="q11" value="3"> git clone</label></fieldset>
+        <fieldset><legend>12. Quel type d'attaque inonde un serveur de requêtes pour le rendre indisponible ?</legend><label><input type="radio" name="q12" value="0"> DDoS (Déni de service distribué)</label><label><input type="radio" name="q12" value="1"> Phishing (Hameçonnage)</label><label><input type="radio" name="q12" value="2"> Man-in-the-Middle</label><label><input type="radio" name="q12" value="3"> Ransomware (Rançongiciel)</label></fieldset>
+        <button type="submit" class="btn btn-primary" style="width:100%">Valider mes réponses</button>
+      </form>
+      <div id="quiz-result" role="status" aria-live="polite"></div>
+    </div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><p>© 2026 Tony Charmant Egerimana — IIT Sfax</p></div></footer>
+  <script src="../js/script.js"></script>
+</body>
+</html>

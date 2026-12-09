@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Matières & Projets — Tony Charmant</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header class="site-header"><div class="container header-inner">
+    <a class="brand" href="../index.html"><img class="brand-mark" src="../assets/img/tonyChar_PROFIL.jpg" alt="Tony Charmant"> Tony Charmant</a>
+    <button class="nav-toggle" aria-label="Ouvrir le menu">☰</button>
+    <nav class="main-nav" aria-label="Navigation principale"><a href="../index.html">Accueil</a><a href="parcours.html">Parcours</a><a href="competences.html">Compétences</a><a href="stages.html">Stages</a><a href="manifestations.html">Événements</a><a href="matieres.html" class="active">Projets</a><a href="passions.html">Passions</a><a href="quizz.html">Quiz</a><a href="contact.html">Contact</a><a href="temoignage.html">Témoignage</a></nav>
+  </div></header>
+
+  <main>
+    <section class="block"><div class="container">
+      <h2 class="section-title">Matières étudiées</h2>
+      <div class="grid grid-2">
+        <article class="card"><h3>Génie logiciel & architecture</h3><ul style="color:var(--muted);font-size:.9rem;margin-left:1.2rem"><li>Conception UML</li><li>Architectures orientées services (SOA)</li><li>Applications réparties</li><li>Qualité et tests logiciels</li></ul></article>
+        <article class="card"><h3>Programmation & développement</h3><ul style="color:var(--muted);font-size:.9rem;margin-left:1.2rem"><li>Algorithmique avancée & structures de données</li><li>POO : Java, Python, C</li><li>Web full-stack : HTML, CSS, JS, Spring Boot, SvelteKit, FastAPI</li><li>Mobile : React Native</li></ul></article>
+        <article class="card"><h3>IA & Data Science</h3><ul style="color:var(--muted);font-size:.9rem;margin-left:1.2rem"><li>Machine Learning & Deep Learning</li><li>Computer Vision</li><li>Systèmes RAG</li><li>Optimisation algorithmique</li></ul></article>
+        <article class="card"><h3>Systèmes, Cloud & Cybersécurité</h3><ul style="color:var(--muted);font-size:.9rem;margin-left:1.2rem"><li>Administration Linux & réseaux</li><li>Docker & Kubernetes</li><li>Cloud Computing (Azure)</li><li>Sécurité des SI</li><li>Bases de données : MySQL, PostgreSQL, SQLite</li></ul></article>
+      </div>
+
+      <h2 class="section-title" style="margin-top:3rem">Projets & TP réalisés</h2>
+      <div class="grid grid-3">
+        <article class="card"><h3>Atlas</h3><p>LMS avec architecture RAG + LLM (Python). Projet de fin d'études FSS / Djagora.</p><span class="tag">RAG • LLM • Python</span></article>
+        <article class="card"><h3>Architecture Cloud hybride</h3><p>Failover Active/Passive Docker ↔ Azure ACI, bascule < 60s via Traffic Manager + monitoring Flask.</p><span class="tag">Azure • Docker • DevOps</span></article>
+        <article class="card"><h3>HomeLab Kubernetes</h3><p>Cluster K3s multi-nœuds automatisé (Vagrant + VirtualBox), supervisé avec Prometheus & Grafana.</p><span class="tag">K3s • Grafana</span></article>
+        <article class="card"><h3>FractureArena</h3><p>Aide au diagnostic médical : 4 modèles comparés en temps réel (MobileNetV2, ResNet50, RF, SVM) + OpenCV + Streamlit.</p><span class="tag">CV • ML • Streamlit</span></article>
+        <article class="card"><h3>Atmo Design</h3><p>E-commerce sécurisé : Spring Boot 3.5, JWT, SvelteKit, MySQL + assistant RAG anti-hallucination.</p><span class="tag">Full-stack • IA</span></article>
+        <article class="card"><h3> KingaBi</h3><p>Détection de fraude Mobile Money temps réel/hors-ligne : XGBoost, TensorFlow Lite, FastAPI, React Native.</p><span class="tag">Cybersécurité • IA</span></article>
+        <article class="card"><h3>BurundAIShield</h3><p>Plateforme de réponse automatisée aux menaces utilisant PDDL.</p><span class="tag">Security • AI</span></article>
+        <article class="card"><h3>Autres (FSS)</h3><p>projectSOA (services Java), projectDAR (apps réparties), docuverify-gov (vérification de documents), AlgoEvo (algorithmes évolutifs).</p><span class="tag">Java • Python</span></article>
+      </div>
+    </div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><p>© 2026 Tony Charmant Egerimana — IIT Sfax</p></div></footer>
+  <script src="../js/script.js"></script>
+</body>
+</html>

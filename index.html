@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tony Charmant Egerimana — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html"><img class="brand-mark" src="assets/img/tonyChar_PROFIL.jpg" alt="Tony Charmant"> Tony Charmant</a>
+      <button class="nav-toggle" aria-label="Ouvrir le menu">☰</button>
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a><a href="pages/parcours.html">Parcours</a><a href="pages/competences.html">Compétences</a>
+        <a href="pages/stages.html">Stages</a><a href="pages/manifestations.html">Événements</a><a href="pages/matieres.html">Projets</a>
+        <a href="pages/passions.html">Passions</a><a href="pages/quizz.html">Quiz</a><a href="pages/contact.html">Contact</a><a href="pages/temoignage.html">Témoignage</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 👇 HERO style "Professional Portfolio" : photo à gauche, texte à droite -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-visual">
+            <div class="hero-blob"></div>
+            <div class="hero-icon">
+              <img src="assets/img/tonyChar_PROFIL.jpg" alt="Photo de profil — Tony Charmant Egerimana">
+            </div>
+          </div>
+          <div class="hero-text">
+            <p class="hero-overline">Portfolio Professionnel</p>
+            <h1>Tony Charmant Egerimana</h1>
+            <span class="pill-badge">💼 <span id="typed"></span><span class="caret"></span></span>
+            <p class="bio">Étudiant en première année du cycle ingénieur en <strong>Computer Engineering</strong> à l'IIT Sfax. Passionné par l'architecture des systèmes, le reverse engineering et la cybersécurité. Ce portfolio présente mon parcours, mes compétences et mes projets.</p>
+            <a class="btn btn-primary" href="pages/matieres.html">Voir mes projets</a>
+            <a class="btn btn-ghost" href="pages/contact.html">Me contacter</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 👇 SECTION RÉACTIVE : tilt 3D + glow + lien cliquable -->
+    <section class="block">
+      <div class="container">
+        <h2 class="section-title">En un coup d'œil</h2>
+        <div class="grid grid-3">
+          <a class="card glance-card reveal" href="pages/parcours.html" data-tilt>
+            <span class="glance-icon">🎓</span>
+            <h3>Formation</h3>
+            <p>Licence en Informatique (FSS, 2026) — actuellement cycle ingénieur Computer Engineering à l'IIT Sfax.</p>
+            <span class="tag">ASIIN accredited</span>
+            <span class="glance-cta">Découvrir le parcours →</span>
+          </a>
+          <a class="card glance-card reveal" href="pages/competences.html" data-tilt>
+            <span class="glance-icon">☁️</span>
+            <h3>Focus technique</h3>
+            <p>Cloud (Azure), virtualisation & conteneurs (Docker, Kubernetes), cybersécurité et systèmes.</p>
+            <span class="tag">Cloud • Security</span>
+            <span class="glance-cta">Voir les compétences →</span>
+          </a>
+          <a class="card glance-card reveal" href="pages/temoignage.html" data-tilt>
+            <span class="glance-icon">🌍</span>
+            <h3>Profil international</h3>
+            <p>Anglais, français, swahili, kirundi — un profil ouvert sur les carrières à l'international.</p>
+            <span class="tag">4 langues</span>
+            <span class="glance-cta">Lire le témoignage →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Tony Charmant Egerimana — IIT Sfax</p>
+      <div class="socials">
+        <a href="https://github.com/etonyCh" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.3-1.8-1.3-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.9 1.2 1.9 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.5.4.9 1.1.9 2.2v3.3c0 .3.1.7.8.6A12 12 0 0 0 12 .3"/></svg></a>
+        <a href="https://www.linkedin.com/in/tony-charmant-e/" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg></a>
+        <a href="mailto:egerimanatonycharmant@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg></a>
+      </div>
+    </div>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

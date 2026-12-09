@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Rapport de projet Web — Portfolio personnel</title>
+  <style>
+    @page { size: A4; margin: 9mm; }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: #23313b; font-family: Arial, Helvetica, sans-serif; font-size: 10.5pt; line-height: 1.48; }
+    .page { position: relative; padding: 8mm 9mm 12mm; page-break-after: always; }
+    .page:last-child { page-break-after: auto; }
+    .eyebrow { color: #177d8a; font-size: 9pt; font-weight: bold; letter-spacing: 1.5px; text-transform: uppercase; }
+    h1 { margin: 14mm 0 3mm; color: #102b38; font-size: 31pt; line-height: 1.12; }
+    h2 { margin: 0 0 5mm; color: #102b38; font-size: 21pt; line-height: 1.2; }
+    h3 { margin: 0 0 2mm; color: #155969; font-size: 12pt; }
+    p { margin: 0 0 3mm; }
+    .subtitle { color: #526671; font-size: 14pt; }
+    .rule { width: 22mm; height: 1.5mm; margin: 7mm 0; background: #35a6b0; }
+    .lead { color: #3d515c; font-size: 12pt; line-height: 1.55; }
+    .hero-card { margin: 12mm 0 8mm; padding: 8mm; border-left: 2mm solid #35a6b0; background: #edf6f7; }
+    .grid { display: flex; gap: 5mm; margin-top: 5mm; }
+    .card { flex: 1; padding: 5mm; border: 0.3mm solid #d5e2e5; border-radius: 2mm; background: #f7fafb; }
+    .card strong { display: block; margin-bottom: 1mm; color: #155969; font-size: 15pt; }
+    .small { color: #60737c; font-size: 9pt; }
+    .page-number { position: absolute; right: 18mm; bottom: 9mm; color: #71838b; font-size: 8pt; }
+    .tree { margin: 2mm 0 5mm; padding: 5mm 6mm; border-radius: 2mm; background: #f2f6f7; color: #243d49; font-family: "Liberation Mono", "Courier New", monospace; font-size: 8.5pt; line-height: 1.42; white-space: pre; }
+    .note { margin-top: 5mm; padding: 4mm 5mm; border-left: 1.5mm solid #35a6b0; background: #edf6f7; }
+    .screenshot-wrap { height: 165mm; display: flex; align-items: center; justify-content: center; margin-top: 3mm; }
+    .screenshot { display: block; max-width: 100%; max-height: 165mm; border: 0.4mm solid #cbd9dc; }
+    .caption { margin-top: 3mm; color: #60737c; font-size: 8.5pt; text-align: center; }
+    ul { margin: 1mm 0 4mm; padding-left: 5mm; }
+    li { margin-bottom: 1.6mm; }
+    table { width: 100%; margin-top: 3mm; border-collapse: collapse; font-size: 9pt; }
+    th { padding: 2.5mm; background: #123744; color: #fff; text-align: left; }
+    td { padding: 2.5mm; border-bottom: 0.3mm solid #d8e2e5; vertical-align: top; }
+    .url { overflow-wrap: anywhere; color: #176f7a; font-weight: bold; }
+    .footer { position: absolute; left: 18mm; bottom: 9mm; color: #71838b; font-size: 8pt; }
+  </style>
+</head>
+<body>
+  <section class="page">
+    <div class="eyebrow">Programmation Web I · Année universitaire 2026–2027</div>
+    <h1>Portfolio<br>personnel</h1>
+    <div class="rule"></div>
+    <p class="subtitle">Rapport de mini-projet Web</p>
+    <p class="lead" style="margin-top:7mm"><strong>Tony Charmant Egerimana</strong><br>Première année du cycle ingénieur — Computer Engineering, IIT Sfax</p>
+
+    <div class="hero-card">
+      <h3>Présentation du projet</h3>
+      <p>Ce site web personnel rassemble les informations principales sur mon parcours, mes compétences, mes expériences, mes projets et mes centres d’intérêt. Il propose une navigation entre dix pages et met en pratique les notions d’HTML, de CSS et de JavaScript étudiées dans le module de Programmation Web I.</p>
+    </div>
+
+    <h3>Objectifs</h3>
+    <p>Présenter un profil et des réalisations dans un site cohérent, organiser les contenus avec des éléments HTML sémantiques, appliquer une feuille de style commune et ajouter des interactions utiles, notamment un quiz corrigé automatiquement.</p>
+
+    <div class="grid">
+      <div class="card"><strong>10</strong><span>pages de portfolio reliées par une navigation commune</span></div>
+      <div class="card"><strong>12</strong><span>questions dans le quiz, avec score et réponses correctes</span></div>
+      <div class="card"><strong>HTML · CSS · JS</strong><span>structure, présentation et interactions du site</span></div>
+    </div>
+
+    <div class="note"><strong>Accès au site publié :</strong> <span class="url">URL de déploiement à ajouter après confirmation</span></div>
+    <div class="footer">Mini-projet Web · IIT Sfax · Décembre 2026</div>
+    <div class="page-number">1 / 4</div>
+  </section>
+
+  <section class="page">
+    <div class="eyebrow">Organisation du projet</div>
+    <h2>Arborescence des fichiers</h2>
+    <p>Le site est réalisé en HTML, CSS et JavaScript sans framework. Les ressources visuelles, la feuille de style et le script sont séparés des pages pour faciliter leur réutilisation et leur maintenance.</p>
+    <div class="tree">portfolio-web/
+├── index.html
+├── css/
+│   └── style.css
+├── js/
+│   └── script.js
+├── pages/
+│   ├── parcours.html
+│   ├── competences.html
+│   ├── stages.html
+│   ├── manifestations.html
+│   ├── matieres.html
+│   ├── passions.html
+│   ├── quizz.html
+│   ├── contact.html
+│   └── temoignage.html
+├── assets/
+│   ├── img/  (portraits, diplôme et illustrations)
+│   ├── vds/  (vidéo de présentation)
+│   └── report/
+│       ├── homepage.png
+│       └── rapport.html
+├── Barème projet Web.pdf
+├── Enoncé projet Web.pdf
+└── Rapport projet Web.pdf</div>
+
+    <h3>Rôle des principaux fichiers</h3>
+    <ul>
+      <li><strong>index.html</strong> : page d’accueil, présentation, navigation principale et accès rapide aux projets et au contact.</li>
+      <li><strong>pages/</strong> : neuf pages complémentaires couvrant le parcours, les compétences, les stages, les événements, les matières et projets, les passions, le quiz, le contact et le témoignage sur l’IIT.</li>
+      <li><strong>css/style.css</strong> : styles partagés pour assurer une identité visuelle cohérente sur les différentes pages.</li>
+      <li><strong>js/script.js</strong> : menu mobile, effets visuels, animation du profil, correction du quiz et préparation du message de contact.</li>
+      <li><strong>assets/</strong> : images et vidéo utilisées dans les pages du portfolio ; le dossier <strong>assets/report/</strong> conserve la capture de la page d’accueil et la version source de ce rapport.</li>
+    </ul>
+    <div class="note"><strong>Navigation :</strong> les pages sont reliées entre elles par un menu commun et utilisent des chemins relatifs vers la feuille de style, le script et les médias.</div>
+    <div class="footer">Portfolio personnel · Tony Charmant Egerimana</div>
+    <div class="page-number">2 / 4</div>
+  </section>
+
+  <section class="page">
+    <div class="eyebrow">Capture d’écran</div>
+    <h2>Page d’accueil</h2>
+    <p>La page d’accueil introduit le portfolio avec une photo, une courte biographie et des boutons d’accès aux projets et au contact. La navigation donne accès aux différentes rubriques ; les cartes résument ensuite la formation, les domaines techniques et le profil international.</p>
+    <div class="screenshot-wrap"><img class="screenshot" src="homepage.png" alt="Capture complète de la page d’accueil du portfolio"></div>
+    <p class="caption">Capture du site exécuté localement — page d’accueil et cartes de présentation.</p>
+    <div class="footer">Capture réalisée le 2 décembre 2026</div>
+    <div class="page-number">3 / 4</div>
+  </section>
+
+  <section class="page">
+    <div class="eyebrow">Fonctionnalités et bilan</div>
+    <h2>Contenus et réalisation</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Contenus du portfolio</h3>
+        <ul>
+          <li>Parcours académique et diplômes ;</li>
+          <li>compétences informatiques et langues ;</li>
+          <li>stages, événements, formations et projets ;</li>
+          <li>passions, qualités et témoignage sur l’IIT ;</li>
+          <li>liens de contact et réseaux professionnels.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Interactions JavaScript</h3>
+        <ul>
+          <li>menu mobile et indication de la page active ;</li>
+          <li>animations légères de présentation et de cartes ;</li>
+          <li>quiz de 12 questions : vérification des réponses, calcul du score et affichage du corrigé ;</li>
+          <li>formulaire de contact préparant un courriel à envoyer depuis le client mail du visiteur.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 style="margin-top:6mm">Correspondance avec le sujet</h3>
+    <table>
+      <thead><tr><th>Attendu</th><th>Éléments présents dans le projet</th></tr></thead>
+      <tbody>
+        <tr><td>Accueil et navigation</td><td>Présentation personnelle, menu, liens sociaux et accès aux rubriques.</td></tr>
+        <tr><td>Pages personnelles</td><td>Parcours, compétences, stages, événements, projets, passions et témoignage IIT.</td></tr>
+        <tr><td>Quiz et JavaScript</td><td>12 questions (dans la plage demandée de 10 à 15), score et réponses correctes.</td></tr>
+        <tr><td>Style et sémantique</td><td>Feuille CSS partagée et balises sémantiques HTML dans les pages.</td></tr>
+        <tr><td>Rapport et hébergement</td><td>Rapport de quatre pages avec arborescence et capture ; URL publiée à ajouter.</td></tr>
+      </tbody>
+    </table>
+
+    <div class="note"><strong>Note sur le contact :</strong> le site est statique. Le formulaire ouvre un nouveau message prérempli dans l’application de messagerie de l’utilisateur ; il ne transmet pas directement les données à un serveur.</div>
+    <div class="note"><strong>Lien du site hébergé :</strong> <span class="url">À compléter dès réception de l’URL directe.</span></div>
+    <div class="footer">Fin du rapport · Programmation Web I · 2026–2027</div>
+    <div class="page-number">4 / 4</div>
+  </section>
+</body>
+</html>
